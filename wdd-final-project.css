@@ -1,0 +1,114 @@
+:root {
+    --forest: #285943;
+    --leaf: #5b8252;
+    --sunshine: #f2d66d;
+    --pale-yellow: #fff8dc;
+    --cream: #fffdf5;
+    --ink: #26352c;
+    --white: #ffffff;
+    --soft-border: #d5dccf;
+    --sample-outline: rgba(38, 53, 44, 0.33);
+    --section-shadow: rgba(38, 53, 44, 0.09);
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background: var(--cream);
+    color: var(--ink);
+}
+
+header {
+    padding: 2rem 1rem;
+    background: var(--forest);
+    color: var(--white);
+    text-align: center;
+}
+
+
+header h1 {
+    margin: 0;
+    font-size: clamp(2rem, 5vw, 3rem);
+}
+
+header p {
+    margin-bottom: 0;
+}
+
+main {
+    width: min(100% - 2rem, 1000px);
+    margin: 2rem auto;
+}
+
+section {
+    margin: 1.5rem 0;
+    padding: 1.5rem;
+    border-radius: 0.4rem;
+    background: var(--white);
+    box-shadow: 0 2px 8px var(--section-shadow);
+}
+
+.wireframes img {
+    display: block;
+    max-width: 100%;
+    height: auto;
+    margin: 1rem auto;
+}
+
+h2 {
+    margin-top: 0;
+    color: var(--forest);
+}
+
+h3 {
+    color: var(--leaf);
+}
+
+.swatches {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
+    gap: 1rem;
+}
+
+.swatch {
+    padding: 1rem;
+    border: 1px solid var(--soft-border);
+    border-radius: 0.4rem;
+}
+
+.color-sample {
+    height: 2rem;
+    margin-bottom: 0.5rem;
+    border: 1px solid var(--sample-outline);
+    border-radius: 0.2rem;
+}
+
+.forest {
+    background: var(--forest);
+}
+
+.leaf {
+    background: var(--leaf);
+}
+
+.sunshine {
+    background: var(--sunshine);
+}
+
+.cream {
+    background: var(--cream);
+}
+
+.pale-yellow {
+    background: var(--pale-yellow);
+}
+
+footer {
+    padding: 1rem;
+    background: var(--forest);
+    color: var(--white);
+    text-align: center;
+}
