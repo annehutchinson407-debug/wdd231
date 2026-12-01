@@ -1,0 +1,214 @@
+.discover-page {
+    max-width: 1200px;
+}
+
+.discover-layout {
+    display: grid;
+    grid-template-areas:
+        "intro"
+        "photo"
+        "demographics"
+        "attractions"
+        "business"
+        "visit";
+    gap: 1rem;
+}
+
+.intro,
+.discover-demographics,
+.discover-attractions,
+.discover-business,
+.discover-visit {
+    padding: 1.25rem;
+    border-radius: 0.5rem;
+    background-color: var(--color-light);
+}
+
+.intro {
+    grid-area: intro;
+    padding: 1.5rem;
+    background-color: var(--color-dark);
+    color: var(--color-very-light);
+}
+
+.intro h1 {
+    margin-bottom: 0.75rem;
+}
+
+.intro p:last-child,
+.discover-demographics p:last-of-type,
+.discover-business p:not(.eyebrow),
+.discover-visit p:not(.eyebrow) {
+    margin-bottom: 0;
+    line-height: 1.6;
+}
+
+.eyebrow {
+    margin: 0 0 0.5rem;
+    color: var(--color-primary);
+    font-size: 0.8rem;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+}
+
+.intro .eyebrow {
+    color: var(--color-highlight);
+}
+
+.discover-photo {
+    grid-area: photo;
+    position: relative;
+    min-height: 14rem;
+    margin: 0;
+    overflow: hidden;
+    border-radius: 0.5rem;
+    background-color: var(--color-dark);
+}
+
+.discover-photo img {
+    width: 100%;
+    height: 100%;
+    min-height: 14rem;
+    object-fit: cover;
+}
+
+.discover-photo figcaption {
+    position: absolute;
+    right: 0;
+    bottom: 0;
+    left: 0;
+    padding: 0.75rem 1rem;
+    background-color: var(--color-dark);
+    color: var(--color-very-light);
+}
+
+.discover-demographics {
+    grid-area: demographics;
+}
+
+.discover-attractions {
+    grid-area: attractions;
+}
+
+.discover-business {
+    grid-area: business;
+}
+
+.discover-visit {
+    grid-area: visit;
+    border: 2px solid var(--color-primary);
+    background-color: var(--color-very-light);
+}
+
+.discover-layout h2 {
+    margin: 0 0 0.75rem;
+    font-size: 1.25rem;
+}
+
+.population {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    margin: 1rem 0;
+    color: var(--color-primary);
+    font-size: 2.25rem;
+    line-height: 1;
+}
+
+.population span {
+    max-width: 12rem;
+    font-weight: 700;
+    line-height: 1.35;
+}
+
+.discover-source,
+.discover-link {
+    display: inline-flex;
+    min-height: 2.75rem;
+    align-items: center;
+    margin-top: 1rem;
+    padding: 0.6rem 0.9rem;
+    border-radius: 0.25rem;
+    background-color: var(--color-primary);
+    color: var(--color-very-light);
+    font-weight: 700;
+    text-decoration: none;
+}
+
+.discover-source:hover,
+.discover-link:hover {
+    background-color: var(--color-dark);
+}
+
+.discover-source:focus-visible,
+.discover-link:focus-visible {
+    outline: 3px solid var(--color-dark);
+    outline-offset: 3px;
+}
+
+.attraction-list {
+    display: grid;
+    gap: 0.75rem;
+}
+
+.attraction {
+    padding-left: 0.85rem;
+    border-left: 3px solid var(--color-primary);
+}
+
+.attraction h3 {
+    margin: 0 0 0.25rem;
+    font-size: 1.05rem;
+}
+
+.attraction p {
+    margin: 0;
+    line-height: 1.5;
+}
+
+@media screen and (min-width: 48rem) {
+    .discover-layout {
+        grid-template-areas:
+            "intro intro"
+            "photo demographics"
+            "attractions attractions"
+            "business visit";
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 1.25rem;
+    }
+
+    .discover-photo,
+    .discover-photo img {
+        min-height: 100%;
+    }
+
+    .discover-layout h2 {
+        font-size: 1.4rem;
+    }
+
+    .attraction-list {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: 1rem;
+    }
+}
+
+@media screen and (min-width: 70rem) {
+    .discover-layout {
+        grid-template-areas:
+            "intro intro photo"
+            "demographics attractions photo"
+            "business business visit";
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: 1.5rem;
+    }
+
+    .intro {
+        padding: 2rem;
+    }
+
+    .discover-photo,
+    .discover-photo img {
+        min-height: 100%;
+    }
+}

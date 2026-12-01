@@ -14,6 +14,11 @@
     <meta property="og:url" content="https://annehutchinson407-debug.github.io/wdd231/chamber/discover.html">
     <meta property="og:image"
         content="https://annehutchinson407-debug.github.io/wdd231/chamber/images/haiku-hawaii.jpg">
+    <script src="scripts/discover.js" defer></script>
+    <link rel="stylesheet" href="styles/directory-normalize.css">
+    <link rel="stylesheet" href="styles/directory.css">
+    <link rel="stylesheet" href="styles/directory-larger.css">
+    <link rel="stylesheet" href="styles/discover.css">
     <link rel="icon" href="favicon.ico">
     <link
         href="https://fonts.googleapis.com/css2?family=Fira+Sans&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=optional"
@@ -42,42 +47,42 @@
             <a href="contact.html">Contact</a>
         </nav>
     </header>
-    <main>
-        <div>
-            <section>
-                <p>Maui's north shore</p>
-                <h1>Discover Haiku</h1>
+    <main class="discover-page">
+        <div class="discover-layout">
+            <section class="intro">
+                <p class="eyebrow">Maui's north shore</p>
+                <h1 id="discover-heading">Discover Haiku</h1>
                 <p>Rooted in the green uplands above Maui's north shore, Haiku is a close-knit community where local
                     enterprise, island agriculture, and outdoor life come together.</p>
             </section>
 
-            <figure>
+            <figure class="discover-photo">
                 <img src="images/haiku-hawaii.jpg" alt="Lush landscape and green hills in Haiku, Maui">
                 <figcaption>A green, rural landscape on Maui's north shore</figcaption>
             </figure>
 
-            <section>
-                <p>The community</p>
-                <h2>A place to put down roots</h2>
-                <p>9,510 people in the Haiku-Pauwela census-designated place</p>
+            <section class="discover-demographics">
+                <p class="eyebrow">The community</p>
+                <h2 id="community-heading">A place to put down roots</h2>
+                <p class="population">9,510 people in the Haiku-Pauwela census-designated place</p>
                 <p>This population count is from the 2020 U.S. Census.</p>
             </section>
 
-            <section>
-                <p>Explore nearby</p>
-                <h2>North shore highlights</h2>
-                <div>
-                    <article>
+            <section class="discover-attractions">
+                <p class="eyebrow">Explore nearby</p>
+                <h2 id="attractions-heading">North shore highlights</h2>
+                <div class="attraction-list">
+                    <article class="attraction">
                         <h3>Twin Falls</h3>
                         <p>A popular stop along the Road to Hana, with waterfall walks and a look at Maui's tropical
                             landscape.</p>
                     </article>
-                    <article>
+                    <article class="attraction">
                         <h3>Ho'okipa Beach Park</h3>
                         <p>Just down the coast near Paia, this well-known shoreline is a favorite spot to watch Maui's
                             wind and waves.</p>
                     </article>
-                    <article>
+                    <article class="attraction">
                         <h3>Haiku town</h3>
                         <p>Find locally owned shops, food, and services while experiencing the relaxed rhythm of an
                             inland Maui community.</p>
@@ -85,18 +90,18 @@
                 </div>
             </section>
 
-            <section>
-                <p>Local opportunity</p>
-                <h2>A community built by local business</h2>
+            <section class="discover-business">
+                <p class="eyebrow">Local opportunity</p>
+                <h2 id="business-heading">A community built by local business</h2>
                 <p>Haiku's rural setting is home to small farms, food producers, makers, and independent service
                     businesses. The chamber connects these local businesses with neighbors, visitors, and one another.
                 </p>
-                <a href="directory.html">Meet our chamber members</a>
+                <a class="discover-link" href="directory.html">Meet our chamber members</a>
             </section>
 
-            <aside>
-                <p>Come see for yourself</p>
-                <h2>Make Haiku your Maui stop</h2>
+            <aside class="discover-visit">
+                <p class="eyebrow">Come see for yourself</p>
+                <h2 id="visit-heading">Make Haiku your Maui stop</h2>
                 <p>Take time to support a local business, explore the north shore, and enjoy the area's tropical,
                     upcountry
                     setting.</p>
@@ -105,8 +110,8 @@
         </div>
     </main>
     <footer>
-        <div>
-            <p>Haiku Chamber of Commerce</p>
+        <div class="footer-contact">
+            <p class="footer-name">Haiku Chamber of Commerce</p>
             <p>1234 Roadside Avenue</p>
             <p>96 Hawaii, USA</p>
             <p>totallyrealinfo@haikucc.org</p>
@@ -123,11 +128,11 @@
                 <img src="images/youtube.svg" alt="YouTube">
             </a>
         </nav>
-        <div>
+        <div class="footer-project">
             <p>WDD231 Class Project</p>
             <p>Anne Ferris</p>
-            <p>© Haiku Chamber of Commerce</p>
-            <p>Last Modified: </p>
+            <p>©<span id="currentYear"></span> Haiku Chamber of Commerce</p>
+            <p>Last Modified: <span id="lastModified"></span></p>
         </div>
     </footer>
 </body>
