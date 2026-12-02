@@ -6,7 +6,7 @@
     "address": "Hana Highway near Mile Marker 2, Haiku, HI 96708",
     "description": "A set of waterfalls along Hana Highway, near the start of the Road to Hana.",
     "moreInfo": "Parking and trail access can change with conditions. Check current visitor information before going.",
-    "image": "twin-falls.jpg"
+    "image": "twin-falls.webp"
   },
   {
     "id": "interest-two",
@@ -15,7 +15,7 @@
     "address": "Haiku Road, Haiku, HI 96708",
     "description": "A shopping area on Haiku Road with food businesses, shops, and everyday services.",
     "moreInfo": "Check listings for current business hours and services.",
-    "image": "haiku-marketplace.jpg"
+    "image": "haiku-marketplace.webp"
   },
   {
     "id": "interest-three",
@@ -24,7 +24,7 @@
     "address": "10600 Hana Highway, Haiku, HI 96708",
     "description": "A botanical garden and lookout located along Hana Highway.",
     "moreInfo": "Check opening hours and admission information before visiting.",
-    "image": "garden-of-eden-arboretum.jpg"
+    "image": "garden-of-eden-arboretum.webp"
   },
   {
     "id": "interest-four",
@@ -33,7 +33,7 @@
     "address": "Hana Highway, Paia, HI 96779",
     "description": "A beach park east of Paia used for surfing and windsurfing.",
     "moreInfo": "Ocean conditions can be hazardous. Follow posted signs and keep away from wildlife.",
-    "image": "hoopika-beach-park.jpg"
+    "image": "hoopika-beach-park.webp"
   },
   {
     "id": "interest-five",
@@ -42,7 +42,7 @@
     "address": "Hana Highway, Paia, HI 96779",
     "description": "A beach park west of Haiku, near Paia.",
     "moreInfo": "Conditions vary with the weather and season. Check local advisories before swimming.",
-    "image": "baldwin-beach-park.jpg"
+    "image": "baldwin-beach-park.webp"
   },
   {
     "id": "interest-six",
@@ -51,7 +51,7 @@
     "address": "Haiku, HI 96708",
     "description": "A public venue used for community activities in Haiku.",
     "moreInfo": "Check Maui County community-center listings for current programs and event information.",
-    "image": "haiku-community-center.jpg"
+    "image": "haiku-community-center.webp"
   },
   {
     "id": "interest-seven",
@@ -60,7 +60,7 @@
     "address": "Baldwin Avenue and Hana Highway, Paia, HI 96779",
     "description": "A north shore town with shops and restaurants along Baldwin Avenue and Hana Highway.",
     "moreInfo": "Paia is west of Haiku, near several north shore beaches.",
-    "image": "paia-town.jpg"
+    "image": "paia-town.webp"
   },
   {
     "id": "interest-eight",
@@ -69,6 +69,6 @@
     "address": "Hana Highway, Haiku, HI 96708",
     "description": "A highway that runs east from Haiku toward Hana, passing through forest and small communities.",
     "moreInfo": "Use designated pullouts and avoid stopping in the roadway.",
-    "image": "hana-highway-scenic-drive.jpg"
+    "image": "hana-highway-scenic-drive.webp"
   }
 ]
