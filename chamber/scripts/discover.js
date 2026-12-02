@@ -31,18 +31,44 @@ function renderVisitMessage() {
 }
 
 function createInterestCard(item) {
-    return `
-        <article class="interest-card" style="grid-area: ${item.area}">
-            <h2>${item.name}</h2>
-            <figure>
-                <img src="images/${item.image}" alt="${item.name}" width="300" height="200" loading="lazy">
-                <figcaption>${item.name}</figcaption>
-            </figure>
-            <address>${item.address}</address>
-            <p>${item.description}</p>
-            <p id="${item.id}-details" class="interest-more-info" hidden>${item.moreInfo}</p>
-            <button class="learn-more" type="button" aria-controls="${item.id}-details">Learn more</button>
-        </article>`;
+    const card = document.createElement("article");
+    card.className = "interest-card";
+    card.style.gridArea = item.area;
+
+    const heading = document.createElement("h2");
+    heading.textContent = item.name;
+
+    const figure = document.createElement("figure");
+    const image = document.createElement("img");
+    image.src = `images/${item.image}`;
+    image.alt = item.name;
+    image.width = 300;
+    image.height = 200;
+    image.loading = "lazy";
+    const caption = document.createElement("figcaption");
+    caption.textContent = item.name;
+    figure.append(image, caption);
+
+    const address = document.createElement("address");
+    address.textContent = item.address;
+
+    const description = document.createElement("p");
+    description.textContent = item.description;
+
+    const moreInfo = document.createElement("p");
+    moreInfo.id = `${item.id}-details`;
+    moreInfo.className = "interest-more-info";
+    moreInfo.hidden = true;
+    moreInfo.textContent = item.moreInfo;
+
+    const button = document.createElement("button");
+    button.className = "learn-more";
+    button.type = "button";
+    button.setAttribute("aria-controls", moreInfo.id);
+    button.textContent = "Learn more";
+
+    card.append(heading, figure, address, description, moreInfo, button);
+    return card;
 }
 
 async function renderInterestCards() {
@@ -53,7 +79,7 @@ async function renderInterestCards() {
         }
 
         const discoverItems = await response.json();
-        interestGrid.innerHTML = discoverItems.map(createInterestCard).join("");
+        interestGrid.replaceChildren(...discoverItems.map(createInterestCard));
 
         interestGrid.querySelectorAll(".learn-more").forEach((button) => {
             button.addEventListener("click", () => {
