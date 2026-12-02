@@ -5,7 +5,7 @@ document.documentElement.classList.add("js");
 document.querySelector("#currentYear").textContent = new Date().getFullYear();
 document.querySelector("#lastModified").textContent = document.lastModified;
 
-const menuToggle = document.querySelector(".menu-toggle");
+const menuToggle = document.querySelector(".menu-button");
 const navigation = document.querySelector("#primary-navigation");
 const interestGrid = document.querySelector("#interest-grid");
 const visitMessage = document.querySelector("#visit-message");

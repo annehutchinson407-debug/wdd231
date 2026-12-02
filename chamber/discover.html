@@ -15,9 +15,6 @@
     <meta property="og:image"
         content="https://annehutchinson407-debug.github.io/wdd231/chamber/images/haiku-hawaii.jpg">
     <script type="module" src="scripts/discover.js"></script>
-    <link rel="stylesheet" href="styles/directory-normalize.css">
-    <link rel="stylesheet" href="styles/directory.css">
-    <link rel="stylesheet" href="styles/directory-larger.css">
     <link rel="stylesheet" href="styles/discover.css">
     <link rel="icon" href="favicon.ico">
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -31,18 +28,18 @@
 
 <body>
     <header>
-        <a class="site-brand" href="../index.html">
+        <a class="header-logo" href="../index.html">
             <img src="images/truck.svg" alt="">
             <span>Haiku Chamber of Commerce</span>
         </a>
-        <button class="menu-toggle" type="button">
+        <button class="menu-button" type="button">
             <span></span>
             <span></span>
             <span></span>
         </button>
         <nav id="primary-navigation">
             <a href="index.html">Home</a>
-            <a href="discover.html">Discover</a>
+            <a class="nav-current" href="discover.html" aria-current="page">Discover</a>
             <a href="directory.html">Directory</a>
             <a href="join.html">Join</a>
         </nav>
@@ -50,7 +47,7 @@
     <main class="discover-page">
         <div class="discover-layout">
             <section class="intro">
-                <p class="eyebrow">Haiku, Maui</p>
+                <p class="section-label">Haiku, Maui</p>
                 <h1 id="discover-heading">Discover Haiku</h1>
                 <p>Haiku is a community on Maui's north shore. The area includes farms, small businesses, and routes
                     toward Hana.</p>
@@ -62,14 +59,14 @@
             </figure>
 
             <section class="discover-demographics">
-                <p class="eyebrow">Population data</p>
+                <p class="section-label">Population data</p>
                 <h2 id="community-heading">Haiku-Pauwela population</h2>
                 <p class="population">9,510 people in the Haiku-Pauwela census-designated place</p>
                 <p>This population count is from the 2020 U.S. Census.</p>
             </section>
 
             <section class="discover-attractions">
-                <p class="eyebrow">Places nearby</p>
+                <p class="section-label">Places nearby</p>
                 <h2 id="attractions-heading">Local places</h2>
                 <div class="attraction-list">
                     <article class="attraction">
@@ -88,7 +85,7 @@
             </section>
 
             <section class="discover-business">
-                <p class="eyebrow">Business</p>
+                <p class="section-label">Business</p>
                 <h2 id="business-heading">Businesses in Haiku</h2>
                 <p>Haiku businesses include farms, food producers, shops, and local services. See the directory for
                     chamber members.</p>
@@ -96,17 +93,17 @@
             </section>
 
             <aside class="discover-visit">
-                <p class="eyebrow">Plan a visit</p>
+                <p class="section-label">Plan a visit</p>
                 <h2 id="visit-heading">Before you go</h2>
                 <p>Check current road, weather, and park information before traveling. Hana Highway is narrow and busy
                     in places.</p>
                 <a class="discover-link" href="join.html">Join the chamber</a>
             </aside>
         </div>
-        <section class="interest-section">
-            <div class="interest-section-heading">
+        <section class="local-places">
+            <div class="places-heading">
                 <div>
-                    <p class="eyebrow">Local places</p>
+                    <p class="section-label">Local places</p>
                     <h2 id="interest-heading">Places to discover</h2>
                 </div>
                 <p id="visit-message" class="visit-message"></p>
