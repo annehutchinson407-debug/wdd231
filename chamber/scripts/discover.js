@@ -12,7 +12,8 @@ const visitMessage = document.querySelector("#visit-message");
 const lastVisitKey = "haikuDiscoverLastVisit";
 
 menuToggle.addEventListener("click", () => {
-    navigation.classList.toggle("is-open");
+    const isOpen = navigation.classList.toggle("is-open");
+    menuToggle.setAttribute("aria-expanded", String(isOpen));
 });
 
 function renderVisitMessage() {
@@ -63,6 +64,7 @@ function createInterestCard(item) {
     description.textContent = item.description;
 
     const moreInfo = document.createElement("p");
+    moreInfo.id = `${item.id}-details`;
     moreInfo.className = "interest-more-info";
     moreInfo.textContent = item.moreInfo;
     moreInfo.hidden = true;
@@ -71,9 +73,14 @@ function createInterestCard(item) {
     button.className = "learn-more";
     button.type = "button";
     button.textContent = "Learn more";
+    button.setAttribute("aria-label", `Learn more about ${item.name}`);
+    button.setAttribute("aria-controls", moreInfo.id);
+    button.setAttribute("aria-expanded", "false");
     button.addEventListener("click", () => {
         moreInfo.hidden = !moreInfo.hidden;
         button.textContent = moreInfo.hidden ? "Learn more" : "Show less";
+        button.setAttribute("aria-label", `${moreInfo.hidden ? "Learn more about" : "Show less about"} ${item.name}`);
+        button.setAttribute("aria-expanded", String(!moreInfo.hidden));
     });
 
     card.append(heading, figure, address, description, moreInfo, button);

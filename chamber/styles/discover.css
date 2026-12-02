@@ -520,6 +520,11 @@ footer p {
     background-color: var(--color-dark);
 }
 
+.learn-more:focus-visible {
+    outline: 3px solid var(--color-dark);
+    outline-offset: 3px;
+}
+
 @media screen and (min-width: 40rem) {
     .places-heading {
         flex-direction: row;
