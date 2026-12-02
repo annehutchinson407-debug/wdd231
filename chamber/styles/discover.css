@@ -14,10 +14,6 @@ footer {
     max-width: 100%;
 }
 
-body {
-    overflow-x: hidden;
-}
-
 :root {
     --color-primary: #0b5d86;
     --color-dark: #0a354a;
@@ -28,6 +24,7 @@ body {
 
 body {
     margin: 0;
+    overflow-x: hidden;
     color: var(--color-dark);
     font-family: "Inter", Arial, sans-serif;
 }
