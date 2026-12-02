@@ -313,7 +313,16 @@ footer p {
 }
 
 .attraction h3 {
-    margin: 0 0 0.25rem;
+    margin: 0 0 0.5rem;
+}
+
+.attraction img {
+    display: block;
+    width: 100%;
+    height: 10rem;
+    margin-bottom: 0.5rem;
+    border-radius: 0.25rem;
+    object-fit: cover;
 }
 
 .attraction p {

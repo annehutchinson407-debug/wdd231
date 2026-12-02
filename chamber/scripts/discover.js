@@ -47,13 +47,13 @@ function createInterestCard(item) {
     const figure = document.createElement("figure");
     const image = document.createElement("img");
     image.src = `images/${item.image}`;
-    image.alt = "Representative green landscape in Haiku, Maui";
+    image.alt = item.name;
     image.width = 300;
     image.height = 200;
     image.loading = "lazy";
 
     const caption = document.createElement("figcaption");
-    caption.textContent = "Representative Haiku area landscape";
+    caption.textContent = item.name;
     figure.append(image, caption);
 
     const address = document.createElement("address");
