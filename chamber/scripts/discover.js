@@ -1,5 +1,3 @@
-import { discoverItems } from "../data/discover.mjs";
-
 document.documentElement.classList.add("js");
 
 document.querySelector("#currentYear").textContent = new Date().getFullYear();
@@ -14,6 +12,13 @@ const lastVisitKey = "haikuDiscoverLastVisit";
 menuToggle.addEventListener("click", () => {
     const isOpen = navigation.classList.toggle("is-open");
     menuToggle.setAttribute("aria-expanded", String(isOpen));
+});
+
+navigation.querySelectorAll("a").forEach((link) => {
+    link.addEventListener("click", () => {
+        navigation.classList.remove("is-open");
+        menuToggle.setAttribute("aria-expanded", "false");
+    });
 });
 
 function renderVisitMessage() {
@@ -87,8 +92,23 @@ function createInterestCard(item) {
     return card;
 }
 
-function renderInterestCards() {
-    interestGrid.replaceChildren(...discoverItems.map(createInterestCard));
+async function renderInterestCards() {
+    try {
+        const response = await fetch("data/discover.json");
+        if (!response.ok) {
+            throw new Error(`Could not load discover data (${response.status})`);
+        }
+
+        const discoverItems = await response.json();
+        if (!Array.isArray(discoverItems) || discoverItems.length !== 8) {
+            throw new Error("Discover data must contain eight places.");
+        }
+
+        interestGrid.replaceChildren(...discoverItems.map(createInterestCard));
+    } catch (error) {
+        console.error("Unable to load Haiku discover places.", error);
+        interestGrid.textContent = "Discover places could not be loaded. Please try again later.";
+    }
 }
 
 try {
