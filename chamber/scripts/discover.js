@@ -1,5 +1,3 @@
-document.documentElement.classList.add("js");
-
 document.querySelector("#currentYear").textContent = new Date().getFullYear();
 document.querySelector("#lastModified").textContent = document.lastModified;
 
@@ -10,86 +8,41 @@ const visitMessage = document.querySelector("#visit-message");
 const lastVisitKey = "haikuDiscoverLastVisit";
 
 menuToggle.addEventListener("click", () => {
-    const isOpen = navigation.classList.toggle("is-open");
-    menuToggle.setAttribute("aria-expanded", String(isOpen));
-});
-
-navigation.querySelectorAll("a").forEach((link) => {
-    link.addEventListener("click", () => {
-        navigation.classList.remove("is-open");
-        menuToggle.setAttribute("aria-expanded", "false");
-    });
+    navigation.classList.toggle("is-open");
 });
 
 function renderVisitMessage() {
     const now = Date.now();
     const storedVisit = localStorage.getItem(lastVisitKey);
-    const previousVisit = Number(storedVisit);
 
-    if (!storedVisit || !Number.isFinite(previousVisit) || previousVisit <= 0) {
-        visitMessage.textContent = "Welcome! Let us know if you have any questions.";
-    } else {
-        const elapsed = now - previousVisit;
-        if (elapsed < 24 * 60 * 60 * 1000) {
+    if (storedVisit) {
+        const days = Math.floor((now - Number(storedVisit)) / (24 * 60 * 60 * 1000));
+        if (days < 1) {
             visitMessage.textContent = "Back so soon! Awesome!";
         } else {
-            const days = Math.floor(elapsed / (24 * 60 * 60 * 1000));
             const unit = days === 1 ? "day" : "days";
             visitMessage.textContent = `You last visited ${days} ${unit} ago.`;
         }
+    } else {
+        visitMessage.textContent = "Welcome! Let us know if you have any questions.";
     }
 
     localStorage.setItem(lastVisitKey, String(now));
 }
 
 function createInterestCard(item) {
-    const card = document.createElement("article");
-    card.className = "interest-card";
-    card.style.gridArea = item.area;
-
-    const heading = document.createElement("h2");
-    heading.textContent = item.name;
-
-    const figure = document.createElement("figure");
-    const image = document.createElement("img");
-    image.src = `images/${item.image}`;
-    image.alt = item.name;
-    image.width = 300;
-    image.height = 200;
-    image.loading = "lazy";
-
-    const caption = document.createElement("figcaption");
-    caption.textContent = item.name;
-    figure.append(image, caption);
-
-    const address = document.createElement("address");
-    address.textContent = item.address;
-
-    const description = document.createElement("p");
-    description.textContent = item.description;
-
-    const moreInfo = document.createElement("p");
-    moreInfo.id = `${item.id}-details`;
-    moreInfo.className = "interest-more-info";
-    moreInfo.textContent = item.moreInfo;
-    moreInfo.hidden = true;
-
-    const button = document.createElement("button");
-    button.className = "learn-more";
-    button.type = "button";
-    button.textContent = "Learn more";
-    button.setAttribute("aria-label", `Learn more about ${item.name}`);
-    button.setAttribute("aria-controls", moreInfo.id);
-    button.setAttribute("aria-expanded", "false");
-    button.addEventListener("click", () => {
-        moreInfo.hidden = !moreInfo.hidden;
-        button.textContent = moreInfo.hidden ? "Learn more" : "Show less";
-        button.setAttribute("aria-label", `${moreInfo.hidden ? "Learn more about" : "Show less about"} ${item.name}`);
-        button.setAttribute("aria-expanded", String(!moreInfo.hidden));
-    });
-
-    card.append(heading, figure, address, description, moreInfo, button);
-    return card;
+    return `
+        <article class="interest-card" style="grid-area: ${item.area}">
+            <h2>${item.name}</h2>
+            <figure>
+                <img src="images/${item.image}" alt="${item.name}" width="300" height="200" loading="lazy">
+                <figcaption>${item.name}</figcaption>
+            </figure>
+            <address>${item.address}</address>
+            <p>${item.description}</p>
+            <p id="${item.id}-details" class="interest-more-info" hidden>${item.moreInfo}</p>
+            <button class="learn-more" type="button" aria-controls="${item.id}-details">Learn more</button>
+        </article>`;
 }
 
 async function renderInterestCards() {
@@ -100,22 +53,20 @@ async function renderInterestCards() {
         }
 
         const discoverItems = await response.json();
-        if (!Array.isArray(discoverItems) || discoverItems.length !== 8) {
-            throw new Error("Discover data must contain eight places.");
-        }
+        interestGrid.innerHTML = discoverItems.map(createInterestCard).join("");
 
-        interestGrid.replaceChildren(...discoverItems.map(createInterestCard));
+        interestGrid.querySelectorAll(".learn-more").forEach((button) => {
+            button.addEventListener("click", () => {
+                const moreInfo = document.getElementById(button.getAttribute("aria-controls"));
+                moreInfo.hidden = !moreInfo.hidden;
+                button.textContent = moreInfo.hidden ? "Learn more" : "Show less";
+            });
+        });
     } catch (error) {
         console.error("Unable to load Haiku discover places.", error);
         interestGrid.textContent = "Discover places could not be loaded. Please try again later.";
     }
 }
 
-try {
-    renderVisitMessage();
-} catch (error) {
-    console.error("Unable to read or save the Haiku discover page visit date.", error);
-    visitMessage.textContent = "Welcome! Let us know if you have any questions.";
-}
-
 renderInterestCards();
+renderVisitMessage();
