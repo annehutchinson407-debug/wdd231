@@ -7,14 +7,14 @@
     <title>Discover Haiku - Haiku Chamber of Commerce</title>
     <meta name="author" content="Anne Ferris">
     <meta name="description"
-        content="This is our group project for wdd, which is about building a chamber of commerce website. This is the discovery page.">
+        content="Information about Haiku, Maui, including the local community and places to visit.">
     <meta property="og:title" content="Discover Haiku - Haiku Chamber of Commerce">
     <meta property="og:description"
-        content="Explore Haiku's community, local economy, and north shore destinations on Maui.">
+        content="Information about Haiku, Maui, its local businesses, and nearby places.">
     <meta property="og:url" content="https://annehutchinson407-debug.github.io/wdd231/chamber/discover.html">
     <meta property="og:image"
         content="https://annehutchinson407-debug.github.io/wdd231/chamber/images/haiku-hawaii.jpg">
-    <script src="scripts/discover.js" defer></script>
+    <script type="module" src="scripts/discover.js"></script>
     <link rel="stylesheet" href="styles/directory-normalize.css">
     <link rel="stylesheet" href="styles/directory.css">
     <link rel="stylesheet" href="styles/directory-larger.css">
@@ -33,81 +33,84 @@
             <img src="images/truck.svg" alt="Logo of a Truck with an Arrow">
             <span>Haiku Chamber of Commerce</span>
         </a>
-        <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-navigation"
-            aria-label="Toggle navigation">
+        <button class="menu-toggle" type="button">
             <span></span>
             <span></span>
             <span></span>
         </button>
         <nav id="primary-navigation">
             <a href="index.html">Home</a>
-            <a href="discover.html" aria-current="page">Discover</a>
+            <a href="discover.html">Discover</a>
             <a href="directory.html">Directory</a>
             <a href="join.html">Join</a>
-            <a href="contact.html">Contact</a>
         </nav>
     </header>
     <main class="discover-page">
         <div class="discover-layout">
             <section class="intro">
-                <p class="eyebrow">Maui's north shore</p>
+                <p class="eyebrow">Haiku, Maui</p>
                 <h1 id="discover-heading">Discover Haiku</h1>
-                <p>Rooted in the green uplands above Maui's north shore, Haiku is a close-knit community where local
-                    enterprise, island agriculture, and outdoor life come together.</p>
+                <p>Haiku is a community on Maui's north shore. The area includes farms, small businesses, and routes
+                    toward Hana.</p>
             </section>
 
             <figure class="discover-photo">
                 <img src="images/haiku-hawaii.jpg" alt="Lush landscape and green hills in Haiku, Maui">
-                <figcaption>A green, rural landscape on Maui's north shore</figcaption>
+                <figcaption>Green landscape in Haiku, Maui</figcaption>
             </figure>
 
             <section class="discover-demographics">
-                <p class="eyebrow">The community</p>
-                <h2 id="community-heading">A place to put down roots</h2>
+                <p class="eyebrow">Population data</p>
+                <h2 id="community-heading">Haiku-Pauwela population</h2>
                 <p class="population">9,510 people in the Haiku-Pauwela census-designated place</p>
                 <p>This population count is from the 2020 U.S. Census.</p>
             </section>
 
             <section class="discover-attractions">
-                <p class="eyebrow">Explore nearby</p>
-                <h2 id="attractions-heading">North shore highlights</h2>
+                <p class="eyebrow">Places nearby</p>
+                <h2 id="attractions-heading">Local places</h2>
                 <div class="attraction-list">
                     <article class="attraction">
                         <h3>Twin Falls</h3>
-                        <p>A popular stop along the Road to Hana, with waterfall walks and a look at Maui's tropical
-                            landscape.</p>
+                        <p>Twin Falls is a set of waterfalls along Hana Highway, near the start of the Road to Hana.</p>
                     </article>
                     <article class="attraction">
                         <h3>Ho'okipa Beach Park</h3>
-                        <p>Just down the coast near Paia, this well-known shoreline is a favorite spot to watch Maui's
-                            wind and waves.</p>
+                        <p>Ho'okipa Beach Park is east of Paia and is known for surfing and windsurfing.</p>
                     </article>
                     <article class="attraction">
                         <h3>Haiku town</h3>
-                        <p>Find locally owned shops, food, and services while experiencing the relaxed rhythm of an
-                            inland Maui community.</p>
+                        <p>Haiku has shops, food businesses, and services along Haiku Road and nearby routes.</p>
                     </article>
                 </div>
             </section>
 
             <section class="discover-business">
-                <p class="eyebrow">Local opportunity</p>
-                <h2 id="business-heading">A community built by local business</h2>
-                <p>Haiku's rural setting is home to small farms, food producers, makers, and independent service
-                    businesses. The chamber connects these local businesses with neighbors, visitors, and one another.
-                </p>
-                <a class="discover-link" href="directory.html">Meet our chamber members</a>
+                <p class="eyebrow">Business</p>
+                <h2 id="business-heading">Businesses in Haiku</h2>
+                <p>Haiku businesses include farms, food producers, shops, and local services. See the directory for
+                    chamber members.</p>
+                <a class="discover-link" href="directory.html">View chamber directory</a>
             </section>
 
             <aside class="discover-visit">
-                <p class="eyebrow">Come see for yourself</p>
-                <h2 id="visit-heading">Make Haiku your Maui stop</h2>
-                <p>Take time to support a local business, explore the north shore, and enjoy the area's tropical,
-                    upcountry
-                    setting.</p>
-                <a>Join the chamber</a>
+                <p class="eyebrow">Plan a visit</p>
+                <h2 id="visit-heading">Before you go</h2>
+                <p>Check current road, weather, and park information before traveling. Hana Highway is narrow and busy
+                    in places.</p>
+                <a class="discover-link" href="join.html">Join the chamber</a>
             </aside>
         </div>
+        <section class="interest-section">
+            <div class="interest-section-heading">
+                <div>
+                    <p class="eyebrow">Local places</p>
+                    <h2 id="interest-heading">Places to discover</h2>
+                </div>
+                <p id="visit-message" class="visit-message"></p>
+            </div>
+            <div id="interest-grid" class="interest-grid"></div>
+        </section>
     </main>
     <footer>
         <div class="footer-contact">
@@ -117,7 +120,7 @@
             <p>totallyrealinfo@haikucc.org</p>
             <p>+1 808 101-1010</p>
         </div>
-        <nav class="social-links" aria-label="Social links">
+        <nav class="social-links">
             <a href="https://github.com/annehutchinson407-debug/wdd231">
                 <img src="images/github.svg" alt="GitHub">
             </a>
