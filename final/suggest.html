@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="author" content="Anne Ferris">
+    <meta name="description"
+        content="Here you can suggest a plant that is missing on the list so it can be added to the planting calendars local library.">
+    <title>Suggest a Plant | All Seasons</title>
+</head>
+
+<body>
+    <header>
+        <a href="index.html">All Seasons <span>Planting Calendar</span></a>
+        <button type="button">Menu</button>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="calendar.html">Plant calendar</a>
+            <a href="suggest.html">Suggest a plant</a>
+        </nav>
+    </header>
+
+    <main>
+        <section>
+            <p>Help the library grow</p>
+            <h1>Suggest a plant</h1>
+            <p>Have a plant that works well where you live? Send in a suggestion. This WDD project does not have a
+                server, so the form will show the response on the next page instead of sending it to a database.</p>
+        </section>
+
+        <section>
+            <h2>Plant suggestion form</h2>
+            <form action="form-action.html" method="get">
+                <label>Your name
+                    <input type="text" autocomplete="name" required>
+                </label>
+                <label>Email address
+                    <input type="email" autocomplete="email" required>
+                </label>
+                <label>Plant name
+                    <input type="text" required>
+                </label>
+                <label>USDA zone where it grows
+                    <select required>
+                        <option value="">Choose a zone</option>
+                        <option value="3">Zone 3</option>
+                        <option value="4">Zone 4</option>
+                        <option value="5">Zone 5</option>
+                        <option value="6">Zone 6</option>
+                        <option value="7">Zone 7</option>
+                        <option value="8">Zone 8</option>
+                        <option value="9">Zone 9</option>
+                        <option value="10">Zone 10</option>
+                    </select>
+                </label>
+                <label>Growing notes
+                    <textarea rows="5"
+                        placeholder="When do you plant it? Does it need a lot of water?"></textarea>
+                </label>
+                <button type="submit">Review my suggestion</button>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <p>All Seasons Planting Calendar</p>
+        <p>Garden notes for learning and planning.</p>
+        <p>© Anne Ferris</p>
+    </footer>
+</body>
+
+</html>

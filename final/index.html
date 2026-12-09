@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="author" content="Anne Ferris">
+    <meta name="description"
+        content="THis is my WDD final project, here you can choose a USDA hardiness zone and annual rainfall pattern to find plants and suggested planting times.">
+    <title>All Seasons | Planting Planner</title>
+</head>
+
+<body>
+    <header>
+        <a href="index.html">All Seasons <span>Planting Calendar</span></a>
+        <button type="button">Menu</button>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="calendar.html">Plant calendar</a>
+            <a href="suggest.html">Suggest a plant</a>
+        </nav>
+    </header>
+
+    <main>
+        <section>
+            <p>A little help for your garden</p>
+            <h1>Grow something good, right where you are.</h1>
+            <p>Pick your USDA hardiness zone and select how much it rains in your location annually. This planner will then suggest plants that woulb be best suited for that kind of climate.</p>
+            <a href="index.html">Make a planting plan</a>
+        </section>
+
+        <section>
+            <div>
+                <p>Your growing conditions</p>
+                <h2>Plan for your garden</h2>
+                <p>Choose your zone and the rainfall that is typical for your garden. You can change these choices
+                    any time.</p>
+            </div>
+            <form>
+                <label>USDA hardiness zone
+                    <select>
+                        <option value="3">Zone 3</option>
+                        <option value="4">Zone 4</option>
+                        <option value="5">Zone 5</option>
+                        <option value="6" selected>Zone 6</option>
+                        <option value="7">Zone 7</option>
+                        <option value="8">Zone 8</option>
+                        <option value="9">Zone 9</option>
+                        <option value="10">Zone 10</option>
+                    </select>
+                </label>
+                <label>Annual rainfall
+                    <select>
+                        <option value="any">Any amount</option>
+                        <option value="low">Low (under 20 inches)</option>
+                        <option value="moderate">Moderate (20–40 inches)</option>
+                        <option value="high">High (over 40 inches)</option>
+                    </select>
+                </label>
+                <label>When is most of your rain?
+                    <select>
+                        <option value="any">No one main season</option>
+                        <option value="spring">Mostly spring</option>
+                        <option value="summer">Mostly summer</option>
+                        <option value="fall">Mostly fall</option>
+                    </select>
+                </label>
+                <button type="submit">Show my plants</button>
+            </form>
+
+            <div>
+                <h2>Plants to consider</h2>
+            </div>
+            <div></div>
+            <p>Planting months are general suggestions. Your local last frost, soil, and weather
+                can change the best time to plant.</p>
+        </section>
+
+        <section>
+            <h2>Why use a hardiness zone?</h2>
+            <p>USDA zones are based on average annual extreme minimum winter temperatures. They are a useful starting
+                point for choosing perennial plants, but they do not tell the whole story about a garden.</p>
+        </section>
+    </main>
+
+    <dialog>
+        <div>
+            <button type="button">Close</button>
+            <p>Plant notes</p>
+            <h2></h2>
+            <p></p>
+        </div>
+    </dialog>
+
+    <footer>
+        <p>All Seasons Planting Calendar</p>
+        <p>Garden notes for learning and planning.</p>
+        <p>© Anne Ferris</p>
+    </footer>
+</body>
+
+</html>
