@@ -6,43 +6,48 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="author" content="Anne Ferris">
     <meta name="description"
-        content="Here you can suggest a plant that is missing on the list so it can be added to the planting calendars local library.">
+        content="Suggest a plant for the All Seasons planting calendar using this simple garden community form.">
+    <meta property="og:title" content="All Seasons | Suggest a Plant">
+    <meta property="og:description" content="Share a plant idea for the All Seasons garden library.">
+    <meta property="og:type" content="website">
     <title>Suggest a Plant | All Seasons</title>
+    <link rel="stylesheet" href="styles/final.css">
+    <script type="module" src="scripts/main.js"></script>
 </head>
 
 <body>
-    <header>
-        <a href="index.html">All Seasons <span>Planting Calendar</span></a>
-        <button type="button">Menu</button>
-        <nav>
+    <header class="site-header">
+        <a class="brand" href="index.html">All Seasons <span>Planting Calendar</span></a>
+        <button class="menu-toggle" type="button">Menu</button>
+        <nav class="site-nav" id="primary-navigation" aria-label="Main navigation">
             <a href="index.html">Home</a>
             <a href="calendar.html">Plant calendar</a>
-            <a href="suggest.html">Suggest a plant</a>
+            <a class="nav-current" href="suggest.html">Suggest a plant</a>
         </nav>
     </header>
 
     <main>
-        <section>
-            <p>Help the library grow</p>
+        <section class="page-intro">
+            <p class="eyebrow">Help the library grow</p>
             <h1>Suggest a plant</h1>
-            <p>Have a plant that works well where you live? Send in a suggestion. This WDD project does not have a
-                server, so the form will show the response on the next page instead of sending it to a database.</p>
+            <p>Have a plant that works well where you live? Send in a suggestion. This class project does not have a
+                server, so the form will show your response on the next page instead of sending it to a database.</p>
         </section>
 
-        <section>
+        <section class="content-section form-section">
             <h2>Plant suggestion form</h2>
-            <form action="form-action.html" method="get">
-                <label>Your name
-                    <input type="text" autocomplete="name" required>
+            <form class="suggestion-form" action="form-action.html" method="get">
+                <label for="name">Your name
+                    <input type="text" id="name" name="name" autocomplete="name" required>
                 </label>
-                <label>Email address
-                    <input type="email" autocomplete="email" required>
+                <label for="email">Email address
+                    <input type="email" id="email" name="email" autocomplete="email" required>
                 </label>
-                <label>Plant name
-                    <input type="text" required>
+                <label for="plant">Plant name
+                    <input type="text" id="plant" name="plant" required>
                 </label>
-                <label>USDA zone where it grows
-                    <select required>
+                <label for="plant-zone">USDA zone where it grows
+                    <select id="plant-zone" name="zone" required>
                         <option value="">Choose a zone</option>
                         <option value="3">Zone 3</option>
                         <option value="4">Zone 4</option>
@@ -54,19 +59,20 @@
                         <option value="10">Zone 10</option>
                     </select>
                 </label>
-                <label>Growing notes
-                    <textarea rows="5"
+                <label for="notes">Growing notes
+                    <textarea id="notes" name="notes" rows="5"
                         placeholder="When do you plant it? Does it need a lot of water?"></textarea>
                 </label>
-                <button type="submit">Review my suggestion</button>
+                <button class="button" type="submit">Review my suggestion</button>
             </form>
         </section>
     </main>
 
-    <footer>
+    <footer class="site-footer">
         <p>All Seasons Planting Calendar</p>
-        <p>Garden notes for learning and planning.</p>
-        <p>© Anne Ferris</p>
+        <p>Garden notes for learning and planning. Check local guidance before planting.</p>
+        <p>© <span id="currentYear"></span> Anne Ferris</p>
+        <p>Last modified: <span id="lastModified"></span></p>
     </footer>
 </body>
 

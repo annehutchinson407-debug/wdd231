@@ -6,39 +6,46 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="author" content="Anne Ferris">
     <meta name="description"
-        content="THis is my WDD final project, here you can choose a USDA hardiness zone and annual rainfall pattern to find plants and suggested planting times.">
+        content="Plan a home garden with All Seasons. Choose a USDA hardiness zone and rainfall pattern to find plants and suggested planting times.">
+    <meta property="og:title" content="All Seasons | Planting Planner">
+    <meta property="og:description"
+        content="Find plants for your USDA hardiness zone and make a simple seasonal planting plan.">
+    <meta property="og:type" content="website">
     <title>All Seasons | Planting Planner</title>
+    <link rel="stylesheet" href="styles/final.css">
+    <script type="module" src="scripts/main.js"></script>
 </head>
 
 <body>
-    <header>
-        <a href="index.html">All Seasons <span>Planting Calendar</span></a>
-        <button type="button">Menu</button>
-        <nav>
-            <a href="index.html">Home</a>
+    <header class="site-header">
+        <a class="brand" href="index.html">All Seasons <span>Planting Calendar</span></a>
+        <button class="menu-toggle" type="button">Menu</button>
+        <nav class="site-nav" id="primary-navigation" aria-label="Main navigation">
+            <a class="nav-current" href="index.html">Home</a>
             <a href="calendar.html">Plant calendar</a>
             <a href="suggest.html">Suggest a plant</a>
         </nav>
     </header>
 
     <main>
-        <section>
-            <p>A little help for your garden</p>
+        <section class="hero">
+            <p class="eyebrow">A little help for your garden</p>
             <h1>Grow something good, right where you are.</h1>
-            <p>Pick your USDA hardiness zone and select how much it rains in your location annually. This planner will then suggest plants that woulb be best suited for that kind of climate.</p>
-            <a href="index.html">Make a planting plan</a>
+            <p>Pick your USDA hardiness zone and tell us about your rain. This starter planner will show plants that
+                may suit your garden and when to start them.</p>
+            <a class="button-link" href="#planner">Make a planting plan</a>
         </section>
 
-        <section>
-            <div>
-                <p>Your growing conditions</p>
+        <section class="content-section" id="planner">
+            <div class="section-heading">
+                <p class="eyebrow">Your growing conditions</p>
                 <h2>Plan for your garden</h2>
                 <p>Choose your zone and the rainfall that is typical for your garden. You can change these choices
                     any time.</p>
             </div>
-            <form>
-                <label>USDA hardiness zone
-                    <select>
+            <form class="filter-form planner-form">
+                <label for="zone">USDA hardiness zone
+                    <select id="zone" name="zone">
                         <option value="3">Zone 3</option>
                         <option value="4">Zone 4</option>
                         <option value="5">Zone 5</option>
@@ -49,53 +56,55 @@
                         <option value="10">Zone 10</option>
                     </select>
                 </label>
-                <label>Annual rainfall
-                    <select>
+                <label for="rainfall">Annual rainfall
+                    <select id="rainfall" name="rainfall">
                         <option value="any">Any amount</option>
                         <option value="low">Low (under 20 inches)</option>
                         <option value="moderate">Moderate (20–40 inches)</option>
                         <option value="high">High (over 40 inches)</option>
                     </select>
                 </label>
-                <label>When is most of your rain?
-                    <select>
+                <label for="rain-season">When is most of your rain?
+                    <select id="rain-season" name="rainSeason">
                         <option value="any">No one main season</option>
                         <option value="spring">Mostly spring</option>
                         <option value="summer">Mostly summer</option>
                         <option value="fall">Mostly fall</option>
                     </select>
                 </label>
-                <button type="submit">Show my plants</button>
+                <button class="button" type="submit">Show my plants</button>
             </form>
 
-            <div>
+            <div class="results-heading">
                 <h2>Plants to consider</h2>
+                <p id="planner-status" class="status-message" role="status" aria-live="polite">Loading the plant list…</p>
             </div>
-            <div></div>
-            <p>Planting months are general suggestions. Your local last frost, soil, and weather
+            <div class="plant-grid" id="planner-results"></div>
+            <p class="fine-print">Planting months are general suggestions. Your local last frost, soil, and weather
                 can change the best time to plant.</p>
         </section>
 
-        <section>
+        <section class="tip-panel">
             <h2>Why use a hardiness zone?</h2>
             <p>USDA zones are based on average annual extreme minimum winter temperatures. They are a useful starting
                 point for choosing perennial plants, but they do not tell the whole story about a garden.</p>
         </section>
     </main>
 
-    <dialog>
-        <div>
-            <button type="button">Close</button>
-            <p>Plant notes</p>
-            <h2></h2>
-            <p></p>
+    <dialog class="plant-dialog" id="plant-dialog" aria-labelledby="dialog-title">
+        <div class="dialog-content">
+            <button class="dialog-close" type="button" aria-label="Close plant details">Close</button>
+            <p class="eyebrow">Plant notes</p>
+            <h2 id="dialog-title"></h2>
+            <p id="dialog-description"></p>
         </div>
     </dialog>
 
-    <footer>
+    <footer class="site-footer">
         <p>All Seasons Planting Calendar</p>
-        <p>Garden notes for learning and planning.</p>
-        <p>© Anne Ferris</p>
+        <p>Garden notes for learning and planning. Check local guidance before planting.</p>
+        <p>© <span id="currentYear"></span> Anne Ferris</p>
+        <p>Last modified: <span id="lastModified"></span></p>
     </footer>
 </body>
 

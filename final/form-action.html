@@ -5,15 +5,20 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="author" content="Anne Ferris">
-    <meta name="description" content="This is the suggestion site of the planting calendar. Her you can review the plant suggestion already entered.">
+    <meta name="description" content="Review the plant suggestion entered for the All Seasons planting calendar.">
+    <meta property="og:title" content="Suggestion Received | All Seasons">
+    <meta property="og:description" content="Review your plant suggestion details.">
+    <meta property="og:type" content="website">
     <title>Suggestion Received | All Seasons</title>
+    <link rel="stylesheet" href="styles/final.css">
+    <script type="module" src="scripts/main.js"></script>
 </head>
 
 <body>
-    <header>
-        <a href="index.html">All Seasons <span>Planting Calendar</span></a>
-        <button type="button">Menu</button>
-        <nav>
+    <header class="site-header">
+        <a class="brand" href="index.html">All Seasons <span>Planting Calendar</span></a>
+        <button class="menu-toggle" type="button">Menu</button>
+        <nav class="site-nav" id="primary-navigation" aria-label="Main navigation">
             <a href="index.html">Home</a>
             <a href="calendar.html">Plant calendar</a>
             <a href="suggest.html">Suggest a plant</a>
@@ -21,23 +26,24 @@
     </header>
 
     <main>
-        <section>
-            <p>Thanks for sharing</p>
+        <section class="page-intro">
+            <p class="eyebrow">Thanks for sharing</p>
             <h1>Your plant suggestion</h1>
-            <p>This page displays the details entered in the form. Nothing is sent to a server. Everything is only saved locally</p>
+            <p>This page displays the details entered in the form. Nothing is sent to a server.</p>
         </section>
-        <section>
+        <section class="content-section">
             <h2>Suggestion details</h2>
-            <p></p>
-            <dl></dl>
-            <a href="calendar.html">Back to the plant calendar</a>
+            <p id="submission-message" class="status-message" role="status"></p>
+            <dl class="submission-details" id="submission-details"></dl>
+            <a class="button-link" href="calendar.html">Back to the plant calendar</a>
         </section>
     </main>
 
-    <footer>
+    <footer class="site-footer">
         <p>All Seasons Planting Calendar</p>
-        <p>Garden notes for learning and planning.</p>
-        <p>© Anne Ferris</p>
+        <p>Garden notes for learning and planning. Check local guidance before planting.</p>
+        <p>© <span id="currentYear"></span> Anne Ferris</p>
+        <p>Last modified: <span id="lastModified"></span></p>
     </footer>
 </body>
 
