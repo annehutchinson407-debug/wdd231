@@ -19,7 +19,7 @@
 <body>
     <header class="site-header">
         <a class="brand" href="index.html">All Seasons <span>Planting Calendar</span></a>
-        <button class="menu-toggle" type="button">Menu</button>
+        <button class="menu-toggle" type="button">☰ Menu</button>
         <nav class="site-nav" id="primary-navigation" aria-label="Main navigation">
             <a href="index.html">Home</a>
             <a class="nav-current" href="calendar.html">Plant calendar</a>
@@ -31,7 +31,7 @@
         <section class="page-intro">
             <p class="eyebrow">The plant library</p>
             <h1>Find a plant for your garden</h1>
-            <p>These are starter suggestions for different growing conditions. Use the filters to narrow the list.</p>
+            <p>These are starter suggestions for different growing conditions. Use the filters to narrow down what would work best in your area.</p>
         </section>
 
         <section class="content-section">
@@ -46,6 +46,8 @@
                         <option value="8">Zone 8</option>
                         <option value="9">Zone 9</option>
                         <option value="10">Zone 10</option>
+                        <option value="11">Zone 11</option>
+                        <option value="12">Zone 12</option>
                     </select>
                 </label>
                 <label for="rainfall">Annual rainfall
@@ -71,7 +73,7 @@
                 <p id="calendar-status" class="status-message" role="status" aria-live="polite">Loading the plant list…</p>
             </div>
             <div class="plant-grid" id="calendar-results"></div>
-            <p class="fine-print">The zone ranges and seasons here are simplified for this student project. Check
+            <p class="fine-print">The zone ranges and seasons here are simplified. Check
                 seed packets and local extension resources for advice specific to your area.</p>
         </section>
     </main>

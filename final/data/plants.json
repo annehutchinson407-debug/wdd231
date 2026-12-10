@@ -1,0 +1,172 @@
+[
+    {
+        "name": "Radish",
+        "category": "Vegetable",
+        "minZone": 2,
+        "maxZone": 12,
+        "sowing": "March to April, then again in fall",
+        "rainfall": "moderate",
+        "rainSeason": "spring",
+        "notes": "Radishes grow quickly and do best in cool weather. Sow small batches every couple of weeks for a longer harvest."
+    },
+    {
+        "name": "Lettuce",
+        "category": "Leafy vegetable",
+        "minZone": 2,
+        "maxZone": 12,
+        "sowing": "March to May, or late summer",
+        "rainfall": "moderate",
+        "rainSeason": "spring",
+        "notes": "Lettuce likes cooler temperatures and steady moisture. A little afternoon shade can help in warmer weather."
+    },
+    {
+        "name": "Peas",
+        "category": "Vegetable",
+        "minZone": 3,
+        "maxZone": 10,
+        "sowing": "March to April",
+        "rainfall": "moderate",
+        "rainSeason": "spring",
+        "notes": "Plant peas as soon as the soil can be worked. Most kinds need a trellis or another support to climb."
+    },
+    {
+        "name": "Carrots",
+        "category": "Root vegetable",
+        "minZone": 3,
+        "maxZone": 12,
+        "sowing": "April to June",
+        "rainfall": "moderate",
+        "rainSeason": "spring",
+        "notes": "Loose, stone-free soil helps carrots grow straight. Keep the soil evenly moist while the seeds germinate."
+    },
+    {
+        "name": "Spinach",
+        "category": "Leafy vegetable",
+        "minZone": 2,
+        "maxZone": 10,
+        "sowing": "March to April, or September",
+        "rainfall": "moderate",
+        "rainSeason": "fall",
+        "notes": "Spinach prefers cool weather and can be planted for both spring and fall harvests."
+    },
+    {
+        "name": "Tomato",
+        "category": "Fruit vegetable",
+        "minZone": 3,
+        "maxZone": 12,
+        "sowing": "Start indoors 6 to 8 weeks before last frost",
+        "rainfall": "high",
+        "rainSeason": "summer",
+        "notes": "Tomatoes need warm weather and plenty of sun. Wait until frost danger has passed before moving plants outside."
+    },
+    {
+        "name": "Sweet pepper",
+        "category": "Fruit vegetable",
+        "minZone": 4,
+        "maxZone": 12,
+        "sowing": "Start indoors 8 to 10 weeks before last frost",
+        "rainfall": "high",
+        "rainSeason": "summer",
+        "notes": "Peppers like warm soil and a sunny spot. They usually need a longer warm season than many other vegetables."
+    },
+    {
+        "name": "Zucchini",
+        "category": "Summer squash",
+        "minZone": 3,
+        "maxZone": 12,
+        "sowing": "May to June, after frost",
+        "rainfall": "high",
+        "rainSeason": "summer",
+        "notes": "Zucchini grows quickly in warm weather. Give each plant room to spread and check it often once fruit starts."
+    },
+    {
+        "name": "Green beans",
+        "category": "Vegetable",
+        "minZone": 3,
+        "maxZone": 12,
+        "sowing": "May to July, after frost",
+        "rainfall": "moderate",
+        "rainSeason": "summer",
+        "notes": "Beans can be sown directly after the soil warms up. Bush varieties are compact, while pole beans climb."
+    },
+    {
+        "name": "Basil",
+        "category": "Herb",
+        "minZone": 4,
+        "maxZone": 12,
+        "sowing": "Start indoors in April or sow outside in May",
+        "rainfall": "moderate",
+        "rainSeason": "summer",
+        "notes": "Basil is a warm-weather herb. Pinch off flower buds to encourage more leafy growth."
+    },
+    {
+        "name": "Kale",
+        "category": "Leafy vegetable",
+        "minZone": 3,
+        "maxZone": 10,
+        "sowing": "April to May, or July to August",
+        "rainfall": "moderate",
+        "rainSeason": "fall",
+        "notes": "Kale handles cool weather well. A fall planting can produce leaves after summer heat has passed."
+    },
+    {
+        "name": "Garlic",
+        "category": "Allium",
+        "minZone": 3,
+        "maxZone": 10,
+        "sowing": "October to November",
+        "rainfall": "moderate",
+        "rainSeason": "fall",
+        "notes": "Plant individual cloves in fall for a summer harvest. Mulch can help protect them over winter."
+    },
+    {
+        "name": "Strawberry",
+        "category": "Fruit",
+        "minZone": 3,
+        "maxZone": 12,
+        "sowing": "Early spring, after the soil can be worked",
+        "rainfall": "moderate",
+        "rainSeason": "spring",
+        "notes": "Strawberries need a sunny location and well-drained soil. Different varieties produce at different times."
+    },
+    {
+        "name": "Lavender",
+        "category": "Herb",
+        "minZone": 5,
+        "maxZone": 10,
+        "sowing": "Plant in spring after frost",
+        "rainfall": "low",
+        "rainSeason": "summer",
+        "notes": "Lavender prefers a sunny place and soil that drains well. It is often unhappy in wet soil."
+    },
+    {
+        "name": "Sunflower",
+        "category": "Flower",
+        "minZone": 2,
+        "maxZone": 12,
+        "sowing": "April to June, after frost",
+        "rainfall": "low",
+        "rainSeason": "summer",
+        "notes": "Sunflowers grow well in a sunny spot. Taller kinds may need a little shelter from strong wind."
+    },
+    {
+        "name": "Chives",
+        "category": "Herb",
+        "minZone": 3,
+        "maxZone": 10,
+        "sowing": "March to May",
+        "rainfall": "moderate",
+        "rainSeason": "spring",
+        "notes": "Chives are a simple perennial herb. Their leaves can be snipped through much of the growing season."
+    },
+    {
+        "name": "Sweet potato",
+        "category": "Root vegetable",
+        "minZone": 8,
+        "maxZone": 12,
+        "sowing": "Plant slips in late spring",
+        "rainfall": "high",
+        "rainSeason": "summer",
+        "notes": "Sweet potatoes need a long stretch of warm weather. Plant slips after the soil has warmed."
+    }
+]
