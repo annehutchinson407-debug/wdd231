@@ -1,5 +1,5 @@
 :root {
-    --forest: #285943;
+    --forest: #1f503a;
     --leaf: #496d43;
     --sunshine: #f2d66d;
     --warm-light: #fff8dc;
@@ -45,8 +45,8 @@ textarea:focus-visible {
     flex-wrap: wrap;
     align-items: center;
     justify-content: space-between;
-    gap: 0.75rem;
-    padding: 0.75rem 1rem;
+    gap: 1rem;
+    padding: 1rem 1rem;
     background: var(--forest);
     color: var(--light);
 }
@@ -55,14 +55,14 @@ textarea:focus-visible {
     display: flex;
     flex-direction: column;
     color: var(--light);
-    font-size: 1.35rem;
+    font-size: 1.3rem;
     font-weight: 700;
     line-height: 1.2;
     text-decoration: none;
 }
 
 .brand span {
-    margin-top: 0.15rem;
+    margin-top: 0.2rem;
     font-size: 0.8rem;
     font-weight: 400;
 }
@@ -73,7 +73,7 @@ textarea:focus-visible {
     height: 44px;
     padding: 0.5rem;
     border: 1px solid var(--light);
-    border-radius: 0.15rem;
+    border-radius: 0.05rem;
     background: var(--clear);
     color: var(--light);
     font-size: 1rem;
@@ -90,8 +90,8 @@ textarea:focus-visible {
     display: inline-flex;
     height: 44px;
     align-items: center;
-    padding: 0.5rem 0.8rem;
-    border-radius: 0.15rem;
+    padding: 0.5rem 1rem;
+    border-radius: 0.1rem;
     color: var(--light);
     text-decoration: none;
 }
@@ -115,7 +115,7 @@ main {
     margin: 1.5rem 0;
     padding: 1.5rem;
     border: 1px solid var(--soft-border);
-    border-radius: 0.15rem;
+    border-radius: 0.1rem;
     background: var(--warm-light);
 }
 
@@ -128,17 +128,17 @@ main {
     display: block;
     width: 100%;
     height: 220px;
-    border-radius: 0.15rem;
+    border-radius: 0.1rem;
     object-fit: cover;
 }
 
 .hero h1,
 .page-intro h1 {
     width: 100%;
-    margin: 0 0 0.75rem;
+    margin: 0 0 1rem;
     color: var(--forest);
-    font-size: 1.9rem;
-    line-height: 1.1;
+    font-size: 2rem;
+    line-height: 1;
 }
 
 .hero-copy>p:not(.eyebrow) {
@@ -147,9 +147,9 @@ main {
 }
 
 .eyebrow {
-    margin: 0 0 0.4rem;
+    margin: 0 0 0.5rem;
     color: var(--leaf);
-    font-size: 0.95rem;
+    font-size: 1rem;
     font-weight: 700;
 }
 
@@ -159,9 +159,9 @@ main {
     height: 46px;
     align-items: center;
     justify-content: center;
-    padding: 0.65rem 1rem;
+    padding: 0.5rem 1rem;
     border: 1px solid var(--forest);
-    border-radius: 0.15rem;
+    border-radius: 0.1rem;
     background: var(--sunshine);
     color: var(--ink);
     font-size: 1rem;
@@ -181,7 +181,7 @@ main {
     margin: 1.25rem 0;
     padding: 1.25rem;
     border: 1px solid var(--soft-border);
-    border-radius: 0.2rem;
+    border-radius: 0.1rem;
     background: var(--light);
 }
 
@@ -211,7 +211,7 @@ h3 {
     gap: 1rem;
     margin: 1.25rem 0 1.5rem;
     padding: 1rem;
-    border-radius: 0.2rem;
+    border-radius: 0.1rem;
     background: var(--warm-light);
 }
 
@@ -227,9 +227,9 @@ select,
 textarea {
     width: 100%;
     height: 44px;
-    padding: 0.7rem 0.75rem;
+    padding: 0.7rem 0.7rem;
     border: 1px solid var(--border);
-    border-radius: 0.15rem;
+    border-radius: 0.1rem;
     background: var(--light);
     color: var(--ink);
     font-size: 1rem;
@@ -270,19 +270,19 @@ textarea {
     padding: 1rem;
     border: 1px solid var(--soft-border);
     border-top: 4px solid var(--leaf);
-    border-radius: 0.15rem;
+    border-radius: 0.1rem;
     background: var(--cream);
 }
 
 .plant-category {
     margin: 0;
     color: var(--leaf);
-    font-size: 0.85rem;
+    font-size: 1rem;
     font-weight: 700;
 }
 
 .plant-card h3 {
-    margin: 0.35rem 0 0.85rem;
+    margin: 0.35rem 0 1rem;
     font-size: 1.35rem;
 }
 
@@ -298,20 +298,20 @@ textarea {
 .plant-card dt,
 .submission-details dt {
     color: var(--forest);
-    font-size: 0.85rem;
+    font-size: 1rem;
     font-weight: 700;
 }
 
 .plant-card dd,
 .submission-details dd {
-    margin: 0 0 0.4rem;
+    margin: 0 0 0.5rem;
     overflow-wrap: anywhere;
 }
 
 .text-button {
     height: 44px;
     margin-top: auto;
-    padding: 0.4rem 0;
+    padding: 0.5rem 0;
     border: 0;
     background: var(--clear);
     color: var(--forest);
@@ -325,7 +325,7 @@ textarea {
 .fine-print {
     margin: 1.25rem 0 0;
     color: var(--leaf);
-    font-size: 0.9rem;
+    font-size: 1rem;
 }
 
 .page-intro {
@@ -368,7 +368,7 @@ textarea {
     width: 520px;
     padding: 0;
     border: 2px solid var(--forest);
-    border-radius: 0.2rem;
+    border-radius: 0.1rem;
     color: var(--ink);
 }
 
@@ -381,15 +381,15 @@ textarea {
 }
 
 .dialog-content h2 {
-    margin: 0.25rem 0 0.75rem;
+    margin: 0.25rem 0 1rem;
 }
 
 .dialog-close {
     float: right;
     height: 44px;
-    padding: 0.4rem 0.75rem;
+    padding: 0.5rem 1rem;
     border: 1px solid var(--forest);
-    border-radius: 0.15rem;
+    border-radius: 0.1rem;
     background: var(--warm-light);
     color: var(--ink);
     font-size: 1rem;
@@ -408,9 +408,9 @@ textarea {
     margin: 0.25rem 0;
 }
 
-@media (width <= 700px) {
+@media (width <=700px) {
     .site-header {
-        padding: 0.75rem 1rem;
+        padding: 1rem 1rem;
     }
 
     .menu-toggle {
