@@ -1,0 +1,71 @@
+@media (width > 700px) {
+    .hero,
+    .page-intro {
+        grid-template-columns: 1.15fr 0.85fr;
+    }
+
+    .feature-image {
+        height: 260px;
+    }
+
+    .hero h1,
+    .page-intro h1 {
+        width: 75%;
+        font-size: 2.25rem;
+    }
+
+    .hero-copy>p:not(.eyebrow),
+    .page-intro p:last-child {
+        width: 75%;
+    }
+
+    .section-heading,
+    .suggestion-form,
+    .submission-details {
+        width: 75%;
+    }
+
+    .form-section {
+        width: 76%;
+    }
+
+    .site-nav {
+        display: flex;
+    }
+}
+
+@media (width > 700px) and (width <= 900px) {
+    .planner-form,
+    .calendar-filters {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .plant-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (width > 900px) {
+    .planner-form {
+        grid-template-columns: repeat(4, 1fr);
+    }
+
+    .calendar-filters {
+        grid-template-columns: repeat(3, 1fr);
+    }
+
+    .plant-grid {
+        grid-template-columns: repeat(3, 1fr);
+    }
+}
+
+@media (width >= 1032px) {
+    .site-header {
+        padding-right: calc((100% - 1000px) / 2);
+        padding-left: calc((100% - 1000px) / 2);
+    }
+
+    main {
+        width: 1000px;
+    }
+}
