@@ -6,7 +6,8 @@ export function initializeNavigation() {
 
     if (menuButton && navigation) {
         menuButton.addEventListener("click", () => {
-            navigation.classList.toggle("is-open");
+            const isOpen = navigation.classList.toggle("is-open");
+            menuButton.setAttribute("aria-expanded", String(isOpen));
         });
     }
 

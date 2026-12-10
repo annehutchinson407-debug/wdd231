@@ -24,19 +24,22 @@
 <body>
     <header class="site-header">
         <a class="brand" href="index.html">All Seasons <span>Planting Calendar</span></a>
-        <button class="menu-toggle" type="button">☰ Menu</button>
+        <button class="menu-toggle" type="button" aria-controls="primary-navigation" aria-expanded="false">☰ Menu</button>
         <nav class="site-nav" id="primary-navigation" aria-label="Main navigation">
             <a href="index.html">Home</a>
             <a href="calendar.html">Plant calendar</a>
             <a href="suggest.html">Suggest a plant</a>
+            <a class="nav-current" href="form-action.html" aria-current="page">Suggestion received</a>
         </nav>
     </header>
 
     <main>
-        <section class="page-intro">
-            <p class="eyebrow">Thanks for sharing</p>
-            <h1>Your plant suggestion</h1>
-            <p>This page displays the details entered in the form. Nothing is sent to a server.</p>
+        <section class="page-intro page-intro-text">
+            <div class="page-intro-copy">
+                <p class="eyebrow">Thanks for sharing</p>
+                <h1>Your plant suggestion</h1>
+                <p>This page displays the details entered in the form. Nothing is sent to a server.</p>
+            </div>
         </section>
         <section class="content-section">
             <h2>Suggestion details</h2>

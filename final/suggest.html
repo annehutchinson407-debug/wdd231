@@ -25,20 +25,22 @@
 <body>
     <header class="site-header">
         <a class="brand" href="index.html">All Seasons <span>Planting Calendar</span></a>
-        <button class="menu-toggle" type="button">☰ Menu</button>
+        <button class="menu-toggle" type="button" aria-controls="primary-navigation" aria-expanded="false">☰ Menu</button>
         <nav class="site-nav" id="primary-navigation" aria-label="Main navigation">
             <a href="index.html">Home</a>
             <a href="calendar.html">Plant calendar</a>
-            <a class="nav-current" href="suggest.html">Suggest a plant</a>
+            <a class="nav-current" href="suggest.html" aria-current="page">Suggest a plant</a>
         </nav>
     </header>
 
     <main>
-        <section class="page-intro">
-            <p class="eyebrow">Help the library grow</p>
-            <h1>Suggest a plant</h1>
-            <p>Have a plant that works well where you live? Send in a suggestion. This class project does not have a
-                server, so the form will show your response on the next page instead of sending it to a database.</p>
+        <section class="page-intro page-intro-text">
+            <div class="page-intro-copy">
+                <p class="eyebrow">Help the library grow</p>
+                <h1>Suggest a plant</h1>
+                <p>Have a plant that works well where you live? Send in a suggestion. This class project does not have a
+                    server, so the form will show your response on the next page instead of sending it to a database.</p>
+            </div>
         </section>
 
         <section class="content-section form-section">
