@@ -6,6 +6,7 @@
     --cream: #fffdf5;
     --ink: #26352c;
     --white: #ffffff;
+    --transparent: #00000000;
     --soft-border: #d5dccf;
     --outline: #8a6800;
     --border: #718071;
@@ -73,7 +74,7 @@ textarea:focus-visible {
     padding: 0.5rem;
     border: 1px solid var(--white);
     border-radius: 0.15rem;
-    background: transparent;
+    background: var(--transparent);
     color: var(--white);
     font-size: 1rem;
     cursor: pointer;
@@ -312,7 +313,7 @@ textarea {
     margin-top: auto;
     padding: 0.4rem 0;
     border: 0;
-    background: transparent;
+    background: var(--transparent);
     color: var(--forest);
     font-size: 1rem;
     font-weight: 700;
